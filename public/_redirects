@@ -1,5 +1,0 @@
-# Cloudflare Pages SPA fallback routing rule
-# Ensures direct navigation to /laboratory/*, /methods/*, /blog/*, etc. serves index.html
-/api/*  /api/:splat  200
-/*      /index.html  200
-
