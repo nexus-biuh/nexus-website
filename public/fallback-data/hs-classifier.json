@@ -1,0 +1,3600 @@
+{
+  "generatedAt": "2026-12-01T00:30:00Z",
+  "modelVersion": "biuh-nexus-comex-hs8-v1.5",
+  "presets": [
+    {
+      "id": "ai-gpu-accelerator",
+      "label": "AI Compute GPU Module",
+      "description": "Data-center AI neural network accelerator processor module with high-bandwidth HBM3 memory interconnect",
+      "suggestedUnitPriceUsd": 1450,
+      "defaultIncoterm": "CIF",
+      "expectedTopHs": "8542.31.00"
+    },
+    {
+      "id": "battery-lithium-carbonate",
+      "label": "Battery-Grade Lithium Carbonate",
+      "description": "Refined battery-grade lithium carbonate powder 99.5% purity for EV cathode precursor synthesis",
+      "suggestedUnitPriceUsd": 14200,
+      "defaultIncoterm": "CIF",
+      "expectedTopHs": "2836.91.00"
+    },
+    {
+      "id": "lithography-wafer-stepper",
+      "label": "Wafer Optical Inspection Unit",
+      "description": "Automated optical laser spectrometer and semiconductor wafer defect metrology inspection instrument",
+      "suggestedUnitPriceUsd": 46500,
+      "defaultIncoterm": "FOB",
+      "expectedTopHs": "9030.82.00"
+    }
+  ],
+  "catalog": [
+    {
+      "hsCode": "8542.31.00",
+      "hs6": "854231",
+      "title": "Electronic integrated circuits: Processors and controllers (GPUs, AI neural accelerators, CPUs, SoCs)",
+      "chapterNote": "WCO Ch. 85 Note 9(b): Monolithic and multi-chip integrated processors/controllers, whether or not combined with HBM memory.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "ai",
+        "neural",
+        "network",
+        "accelerator",
+        "processor",
+        "gpu",
+        "cpu",
+        "soc",
+        "compute",
+        "data-center",
+        "interconnect",
+        "controller",
+        "integrated"
+      ],
+      "baseLogit": 1.18,
+      "referenceUnit": "USD / module",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 2737.37,
+          "quantityUnits": 98
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 1432.95,
+          "quantityUnits": 111
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 1746.06,
+          "quantityUnits": 38
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 1820.08,
+          "quantityUnits": 40
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 1770.02,
+          "quantityUnits": 164
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 2953.86,
+          "quantityUnits": 41
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 1451.28,
+          "quantityUnits": 79
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 1956.28,
+          "quantityUnits": 31
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 1775.93,
+          "quantityUnits": 42
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 1357.84,
+          "quantityUnits": 110
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 2417.39,
+          "quantityUnits": 155
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 1900.77,
+          "quantityUnits": 138
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 2681.28,
+          "quantityUnits": 139
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 1855.01,
+          "quantityUnits": 43
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 1938.93,
+          "quantityUnits": 49
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 990.05,
+          "quantityUnits": 162
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 1837.75,
+          "quantityUnits": 57
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 1873.18,
+          "quantityUnits": 93
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 1417.56,
+          "quantityUnits": 145
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 1501.09,
+          "quantityUnits": 27
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 2042.32,
+          "quantityUnits": 64
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 1493.81,
+          "quantityUnits": 90
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 1877.44,
+          "quantityUnits": 161
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 2148.31,
+          "quantityUnits": 102
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 1573.44,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 1590.33,
+          "quantityUnits": 53
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 1712.52,
+          "quantityUnits": 118
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 1590.48,
+          "quantityUnits": 88
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 1504.63,
+          "quantityUnits": 87
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 2162.2,
+          "quantityUnits": 127
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 1614.98,
+          "quantityUnits": 170
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 1641,
+          "quantityUnits": 190
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 1998.01,
+          "quantityUnits": 119
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 1305.41,
+          "quantityUnits": 166
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 1100.7,
+          "quantityUnits": 143
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 1847.04,
+          "quantityUnits": 184
+        },
+        {
+          "id": "COMEX-2136",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 1349.76,
+          "quantityUnits": 27
+        },
+        {
+          "id": "COMEX-2137",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 1592.82,
+          "quantityUnits": 159
+        },
+        {
+          "id": "COMEX-2138",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 1633.75,
+          "quantityUnits": 118
+        },
+        {
+          "id": "COMEX-2139",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 886.55,
+          "quantityUnits": 151
+        },
+        {
+          "id": "COMEX-2140",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 3749.2,
+          "quantityUnits": 181
+        },
+        {
+          "id": "COMEX-2141",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 490.47,
+          "quantityUnits": 144
+        }
+      ]
+    },
+    {
+      "hsCode": "8542.32.00",
+      "hs6": "854232",
+      "title": "Electronic integrated circuits: Memories (High-Bandwidth Memory HBM3, DRAM, NAND Flash)",
+      "chapterNote": "Dedicated semiconductor memory integrated circuits not combined with logic compute cores.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "hbm",
+        "hbm3",
+        "memory",
+        "dram",
+        "nand",
+        "flash",
+        "integrated",
+        "module",
+        "interconnect"
+      ],
+      "baseLogit": 0.76,
+      "referenceUnit": "USD / stack",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 553.37,
+          "quantityUnits": 49
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 600.74,
+          "quantityUnits": 18
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 480.38,
+          "quantityUnits": 127
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 542.39,
+          "quantityUnits": 140
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 519.9,
+          "quantityUnits": 142
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 418.69,
+          "quantityUnits": 183
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 510.76,
+          "quantityUnits": 164
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 380.97,
+          "quantityUnits": 115
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 511.75,
+          "quantityUnits": 147
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 367.1,
+          "quantityUnits": 40
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 726.01,
+          "quantityUnits": 98
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 529.65,
+          "quantityUnits": 61
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 686.46,
+          "quantityUnits": 140
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 395.93,
+          "quantityUnits": 169
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 469.55,
+          "quantityUnits": 186
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 361.48,
+          "quantityUnits": 151
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 560.19,
+          "quantityUnits": 59
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 522.14,
+          "quantityUnits": 185
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 491.15,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 600.87,
+          "quantityUnits": 157
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 546.9,
+          "quantityUnits": 50
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 388.1,
+          "quantityUnits": 68
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 387.7,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 664.13,
+          "quantityUnits": 122
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 655.82,
+          "quantityUnits": 76
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 440.85,
+          "quantityUnits": 44
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 455.38,
+          "quantityUnits": 185
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 459.47,
+          "quantityUnits": 147
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 537.48,
+          "quantityUnits": 181
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 599.58,
+          "quantityUnits": 94
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 735.34,
+          "quantityUnits": 149
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 513.41,
+          "quantityUnits": 127
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 521.36,
+          "quantityUnits": 159
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 378.07,
+          "quantityUnits": 175
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 441.1,
+          "quantityUnits": 134
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 602.48,
+          "quantityUnits": 30
+        },
+        {
+          "id": "COMEX-2136",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 749.13,
+          "quantityUnits": 16
+        },
+        {
+          "id": "COMEX-2137",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 207.09,
+          "quantityUnits": 20
+        }
+      ]
+    },
+    {
+      "hsCode": "8471.50.00",
+      "hs6": "847150",
+      "title": "Processing units for automatic data processing machines (AI training server nodes & compute blades)",
+      "chapterNote": "Complete chassis/server digital processing units containing storage and I/O in the same housing.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "server",
+        "data-center",
+        "compute",
+        "ai",
+        "processing",
+        "node",
+        "blade",
+        "accelerator"
+      ],
+      "baseLogit": 0.68,
+      "referenceUnit": "USD / server unit",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 22370.46,
+          "quantityUnits": 187
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 24956.98,
+          "quantityUnits": 38
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 21655.04,
+          "quantityUnits": 184
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 17455.18,
+          "quantityUnits": 138
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 15274.75,
+          "quantityUnits": 183
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 27449.09,
+          "quantityUnits": 193
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 20756.42,
+          "quantityUnits": 86
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 31511.64,
+          "quantityUnits": 37
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 20309.97,
+          "quantityUnits": 160
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 15742.52,
+          "quantityUnits": 74
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 17310.85,
+          "quantityUnits": 36
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 25994.47,
+          "quantityUnits": 80
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 19602.37,
+          "quantityUnits": 121
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 18894.36,
+          "quantityUnits": 141
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 24054.28,
+          "quantityUnits": 190
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 11162.19,
+          "quantityUnits": 82
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 20796.23,
+          "quantityUnits": 149
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 21748.11,
+          "quantityUnits": 38
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 20258.12,
+          "quantityUnits": 82
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 16082.93,
+          "quantityUnits": 72
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 18531.64,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 16256.37,
+          "quantityUnits": 65
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 21059.72,
+          "quantityUnits": 65
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 17511.38,
+          "quantityUnits": 22
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 17761.59,
+          "quantityUnits": 100
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 30806.75,
+          "quantityUnits": 130
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 18704.29,
+          "quantityUnits": 143
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 20886.2,
+          "quantityUnits": 180
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 13834.97,
+          "quantityUnits": 152
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 22661.93,
+          "quantityUnits": 77
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "TWN",
+          "partnerName": "Taiwan, China",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 28116.01,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 27575.63,
+          "quantityUnits": 26
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 18987.85,
+          "quantityUnits": 32
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "MYS",
+          "partnerName": "Malaysia",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 16840.46,
+          "quantityUnits": 82
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 46747.23,
+          "quantityUnits": 193
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 9762.32,
+          "quantityUnits": 24
+        }
+      ]
+    },
+    {
+      "hsCode": "2836.91.00",
+      "hs6": "283691",
+      "title": "Lithium carbonates (processed battery-grade Li2CO3 >= 99.5% & technical grade)",
+      "chapterNote": "WCO Heading 2836: Inorganic refined lithium carbonate salts derived from continental brines or spodumene conversion.",
+      "mfnTariffPct": 3.7,
+      "keywords": [
+        "lithium",
+        "carbonate",
+        "battery-grade",
+        "refined",
+        "powder",
+        "purity",
+        "ev",
+        "cathode",
+        "precursor",
+        "mineral"
+      ],
+      "baseLogit": 1.16,
+      "referenceUnit": "USD / metric ton",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 13199.55,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 16477.53,
+          "quantityUnits": 50
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 12037.43,
+          "quantityUnits": 83
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 14921.16,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 14480.45,
+          "quantityUnits": 111
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 12235.03,
+          "quantityUnits": 102
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 14241.63,
+          "quantityUnits": 109
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 8022.21,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 12297.83,
+          "quantityUnits": 53
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 12186.53,
+          "quantityUnits": 171
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 11136.27,
+          "quantityUnits": 101
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 14280.27,
+          "quantityUnits": 168
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 12736.64,
+          "quantityUnits": 183
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 11971.57,
+          "quantityUnits": 120
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 12594.03,
+          "quantityUnits": 105
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 23517.98,
+          "quantityUnits": 42
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 9521.87,
+          "quantityUnits": 20
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 16185.69,
+          "quantityUnits": 94
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 11895.82,
+          "quantityUnits": 122
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 19731.5,
+          "quantityUnits": 111
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 13675.21,
+          "quantityUnits": 181
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 14969.62,
+          "quantityUnits": 107
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 13268.64,
+          "quantityUnits": 46
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 14836.19,
+          "quantityUnits": 149
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 13669.53,
+          "quantityUnits": 93
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 12058.89,
+          "quantityUnits": 108
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 11983.56,
+          "quantityUnits": 42
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 10626.39,
+          "quantityUnits": 18
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 10700.76,
+          "quantityUnits": 23
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 17339.96,
+          "quantityUnits": 159
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 14101.44,
+          "quantityUnits": 73
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 17555.98,
+          "quantityUnits": 106
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 11302.17,
+          "quantityUnits": 100
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 19781.85,
+          "quantityUnits": 18
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 12900.88,
+          "quantityUnits": 28
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 11617.01,
+          "quantityUnits": 96
+        },
+        {
+          "id": "COMEX-2136",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 12521.53,
+          "quantityUnits": 44
+        },
+        {
+          "id": "COMEX-2137",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 19426.97,
+          "quantityUnits": 82
+        },
+        {
+          "id": "COMEX-2138",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 21932.15,
+          "quantityUnits": 146
+        },
+        {
+          "id": "COMEX-2139",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 6663.18,
+          "quantityUnits": 126
+        }
+      ]
+    },
+    {
+      "hsCode": "2825.20.00",
+      "hs6": "282520",
+      "title": "Lithium oxide and hydroxide (battery-grade LiOH·H2O for high-nickel NCM cathodes)",
+      "chapterNote": "Covers refined lithium hydroxide monohydrate used in high-energy-density EV battery cells.",
+      "mfnTariffPct": 3.7,
+      "keywords": [
+        "lithium",
+        "hydroxide",
+        "oxide",
+        "battery-grade",
+        "cathode",
+        "ncm",
+        "ev",
+        "refined",
+        "precursor"
+      ],
+      "baseLogit": 0.78,
+      "referenceUnit": "USD / metric ton",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 11003.2,
+          "quantityUnits": 51
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 22121.25,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 13344.91,
+          "quantityUnits": 186
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 13501.22,
+          "quantityUnits": 193
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 16404.61,
+          "quantityUnits": 184
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 22855.29,
+          "quantityUnits": 165
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 14048.61,
+          "quantityUnits": 163
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 19704.94,
+          "quantityUnits": 81
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 12526.78,
+          "quantityUnits": 19
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 18526.86,
+          "quantityUnits": 51
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 13223.67,
+          "quantityUnits": 170
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 17399.59,
+          "quantityUnits": 115
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 7734.28,
+          "quantityUnits": 97
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 14264.55,
+          "quantityUnits": 121
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 17513.2,
+          "quantityUnits": 168
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 16881.39,
+          "quantityUnits": 126
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 21199,
+          "quantityUnits": 16
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 16725.32,
+          "quantityUnits": 138
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 15801.69,
+          "quantityUnits": 109
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 15054.32,
+          "quantityUnits": 147
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 14071.49,
+          "quantityUnits": 25
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 15135.43,
+          "quantityUnits": 102
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 15488.14,
+          "quantityUnits": 135
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 20040.5,
+          "quantityUnits": 75
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 16678.75,
+          "quantityUnits": 43
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 16848.9,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 12480.64,
+          "quantityUnits": 153
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 16026.71,
+          "quantityUnits": 47
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 15086.08,
+          "quantityUnits": 144
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 19216.3,
+          "quantityUnits": 75
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 13648.65,
+          "quantityUnits": 66
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 23526.92,
+          "quantityUnits": 138
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 12171.65,
+          "quantityUnits": 29
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 16969.98,
+          "quantityUnits": 49
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 18048.23,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 9521.03,
+          "quantityUnits": 194
+        }
+      ]
+    },
+    {
+      "hsCode": "8507.60.00",
+      "hs6": "850760",
+      "title": "Lithium-ion electric accumulators (EV traction battery packs & grid storage cells)",
+      "chapterNote": "Finished rechargeable lithium-ion cells, modules, and assembled battery packs.",
+      "mfnTariffPct": 3.4,
+      "keywords": [
+        "lithium-ion",
+        "battery",
+        "ev",
+        "accumulator",
+        "cell",
+        "cathode",
+        "pack",
+        "storage"
+      ],
+      "baseLogit": 0.71,
+      "referenceUnit": "USD / pack",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 4381.23,
+          "quantityUnits": 20
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 4679.02,
+          "quantityUnits": 102
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 4741.68,
+          "quantityUnits": 29
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 5104.79,
+          "quantityUnits": 115
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 3568.11,
+          "quantityUnits": 175
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 4005.18,
+          "quantityUnits": 135
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 3066.33,
+          "quantityUnits": 55
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 4478.97,
+          "quantityUnits": 183
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 3905.58,
+          "quantityUnits": 22
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 4444.64,
+          "quantityUnits": 192
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 3570.61,
+          "quantityUnits": 33
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 4047.57,
+          "quantityUnits": 150
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 4272.8,
+          "quantityUnits": 39
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 4906.57,
+          "quantityUnits": 164
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 4486.16,
+          "quantityUnits": 158
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 4749.39,
+          "quantityUnits": 16
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 4034.58,
+          "quantityUnits": 86
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 4463.12,
+          "quantityUnits": 92
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 4267.87,
+          "quantityUnits": 194
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 4020.98,
+          "quantityUnits": 142
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 4026.04,
+          "quantityUnits": 182
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 4685.51,
+          "quantityUnits": 100
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 4002.04,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 4105.26,
+          "quantityUnits": 27
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 3098.83,
+          "quantityUnits": 23
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 5001.08,
+          "quantityUnits": 142
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 4066.12,
+          "quantityUnits": 73
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 6381.14,
+          "quantityUnits": 160
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 3137.94,
+          "quantityUnits": 123
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 5539.16,
+          "quantityUnits": 67
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 3672.77,
+          "quantityUnits": 137
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 4820.82,
+          "quantityUnits": 184
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 4418.49,
+          "quantityUnits": 185
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 6199.53,
+          "quantityUnits": 61
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 3164.45,
+          "quantityUnits": 112
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 4186.56,
+          "quantityUnits": 75
+        },
+        {
+          "id": "COMEX-2136",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 6517.89,
+          "quantityUnits": 67
+        },
+        {
+          "id": "COMEX-2137",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 2847.79,
+          "quantityUnits": 91
+        }
+      ]
+    },
+    {
+      "hsCode": "2842.90.10",
+      "hs6": "284290",
+      "title": "Nickel-cobalt-manganese double or complex salts & mixed cathode active precursors",
+      "chapterNote": "Covers processed NCM/NCA chemical intermediates for lithium-ion battery manufacturing.",
+      "mfnTariffPct": 3.7,
+      "keywords": [
+        "cathode",
+        "precursor",
+        "synthesis",
+        "nickel",
+        "cobalt",
+        "manganese",
+        "battery-grade",
+        "powder"
+      ],
+      "baseLogit": 0.65,
+      "referenceUnit": "USD / metric ton",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 18521.61,
+          "quantityUnits": 127
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 14595.05,
+          "quantityUnits": 86
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 14823.14,
+          "quantityUnits": 126
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 15970.32,
+          "quantityUnits": 97
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 17877.6,
+          "quantityUnits": 16
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 21854.76,
+          "quantityUnits": 119
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 11483.42,
+          "quantityUnits": 161
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 16868.88,
+          "quantityUnits": 88
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 13835.36,
+          "quantityUnits": 186
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 19941.24,
+          "quantityUnits": 43
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 15865.33,
+          "quantityUnits": 55
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 17183.47,
+          "quantityUnits": 100
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 18297.61,
+          "quantityUnits": 61
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 16051.65,
+          "quantityUnits": 99
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 19402.37,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 15044.01,
+          "quantityUnits": 83
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 15942.48,
+          "quantityUnits": 142
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 18191.88,
+          "quantityUnits": 39
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 16635.75,
+          "quantityUnits": 40
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 16104.43,
+          "quantityUnits": 120
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 20710.93,
+          "quantityUnits": 42
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 25060.6,
+          "quantityUnits": 66
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 14680.36,
+          "quantityUnits": 79
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 22052.49,
+          "quantityUnits": 85
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 16667.83,
+          "quantityUnits": 60
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 23432.74,
+          "quantityUnits": 138
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 15369.41,
+          "quantityUnits": 106
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 20787,
+          "quantityUnits": 195
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "IDN",
+          "partnerName": "Indonesia",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 10605.11,
+          "quantityUnits": 156
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 19960.6,
+          "quantityUnits": 55
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "CHL",
+          "partnerName": "Chile",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 18522.36,
+          "quantityUnits": 98
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "AUS",
+          "partnerName": "Australia",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 19683.21,
+          "quantityUnits": 38
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 25497.94,
+          "quantityUnits": 95
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "KOR",
+          "partnerName": "South Korea",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 7293.55,
+          "quantityUnits": 16
+        }
+      ]
+    },
+    {
+      "hsCode": "9030.82.00",
+      "hs6": "903082",
+      "title": "Instruments and apparatus for measuring or checking semiconductor wafers or devices",
+      "chapterNote": "WCO Heading 9030: Automated wafer defect inspection, electrical probing, and fab metrology tools.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "semiconductor",
+        "wafer",
+        "defect",
+        "metrology",
+        "inspection",
+        "automated",
+        "instrument",
+        "optical",
+        "laser"
+      ],
+      "baseLogit": 1.14,
+      "referenceUnit": "USD / system",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 62643.96,
+          "quantityUnits": 52
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 46779.45,
+          "quantityUnits": 122
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 46665.61,
+          "quantityUnits": 154
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 61976.6,
+          "quantityUnits": 179
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 49110.35,
+          "quantityUnits": 35
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 46704.89,
+          "quantityUnits": 189
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 65355.46,
+          "quantityUnits": 34
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 60472.14,
+          "quantityUnits": 89
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 52212.86,
+          "quantityUnits": 57
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 51219.7,
+          "quantityUnits": 29
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 34769.29,
+          "quantityUnits": 160
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 44977.25,
+          "quantityUnits": 100
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 58062.65,
+          "quantityUnits": 142
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 61489.22,
+          "quantityUnits": 115
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 52053.32,
+          "quantityUnits": 61
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 68807.48,
+          "quantityUnits": 123
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 32211.29,
+          "quantityUnits": 168
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 47503.93,
+          "quantityUnits": 44
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 58902.42,
+          "quantityUnits": 175
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 57766.85,
+          "quantityUnits": 35
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 52364.09,
+          "quantityUnits": 147
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 57877.43,
+          "quantityUnits": 188
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 32587.43,
+          "quantityUnits": 167
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 77604.27,
+          "quantityUnits": 131
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 38912.79,
+          "quantityUnits": 91
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 67767.12,
+          "quantityUnits": 178
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 53232.71,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 70926.85,
+          "quantityUnits": 119
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 33828.52,
+          "quantityUnits": 153
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 68733.91,
+          "quantityUnits": 96
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 53215.72,
+          "quantityUnits": 144
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 66413.9,
+          "quantityUnits": 52
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 71344.6,
+          "quantityUnits": 28
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 46146.53,
+          "quantityUnits": 176
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 38485.94,
+          "quantityUnits": 59
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 48619.53,
+          "quantityUnits": 146
+        },
+        {
+          "id": "COMEX-2136",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 123977.69,
+          "quantityUnits": 109
+        },
+        {
+          "id": "COMEX-2137",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 21803.56,
+          "quantityUnits": 61
+        }
+      ]
+    },
+    {
+      "hsCode": "8486.20.00",
+      "hs6": "848620",
+      "title": "Machines and apparatus for the manufacture of semiconductor devices or electronic integrated circuits",
+      "chapterNote": "Covers DUV/EUV photolithography steppers, CVD/ALD deposition, and dry etching equipment.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "semiconductor",
+        "wafer",
+        "lithography",
+        "stepper",
+        "etching",
+        "fab",
+        "integrated",
+        "optical"
+      ],
+      "baseLogit": 0.79,
+      "referenceUnit": "USD / subsystem",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 155221.58,
+          "quantityUnits": 35
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 96035.72,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 144115.44,
+          "quantityUnits": 37
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 190591.44,
+          "quantityUnits": 77
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 85642.44,
+          "quantityUnits": 95
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 122109.2,
+          "quantityUnits": 125
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 112885.1,
+          "quantityUnits": 121
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 134282.84,
+          "quantityUnits": 63
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 148627.33,
+          "quantityUnits": 82
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 148226.95,
+          "quantityUnits": 120
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 100188.47,
+          "quantityUnits": 45
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 117765.94,
+          "quantityUnits": 60
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 140642.34,
+          "quantityUnits": 152
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 79898.73,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 121735.75,
+          "quantityUnits": 110
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 134647.15,
+          "quantityUnits": 158
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 103346.89,
+          "quantityUnits": 79
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 114338.14,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 137058.51,
+          "quantityUnits": 66
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 117102.32,
+          "quantityUnits": 78
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 111571.67,
+          "quantityUnits": 179
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 178318.92,
+          "quantityUnits": 145
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 77074.86,
+          "quantityUnits": 20
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 139065.43,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 195943.13,
+          "quantityUnits": 182
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 90359.49,
+          "quantityUnits": 87
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 139131.66,
+          "quantityUnits": 57
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 126575.43,
+          "quantityUnits": 57
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 124836.5,
+          "quantityUnits": 38
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 151396,
+          "quantityUnits": 182
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 159572.37,
+          "quantityUnits": 110
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 126329.03,
+          "quantityUnits": 191
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 287412.43,
+          "quantityUnits": 68
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 62911.59,
+          "quantityUnits": 24
+        }
+      ]
+    },
+    {
+      "hsCode": "9027.30.40",
+      "hs6": "902730",
+      "title": "Spectrometers, spectrophotometers and spectrographs using optical radiations (UV, visible, IR)",
+      "chapterNote": "Optical analytical dispersion/diffraction instruments with CCD/CMOS detector arrays.",
+      "mfnTariffPct": 0,
+      "keywords": [
+        "optical",
+        "laser",
+        "spectrometer",
+        "uv",
+        "infrared",
+        "inspection",
+        "instrument",
+        "metrology"
+      ],
+      "baseLogit": 0.74,
+      "referenceUnit": "USD / instrument",
+      "historicalPrices": [
+        {
+          "id": "COMEX-2100",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 37497.45,
+          "quantityUnits": 162
+        },
+        {
+          "id": "COMEX-2101",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 24763.87,
+          "quantityUnits": 124
+        },
+        {
+          "id": "COMEX-2102",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 17043.4,
+          "quantityUnits": 140
+        },
+        {
+          "id": "COMEX-2103",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 33065.91,
+          "quantityUnits": 65
+        },
+        {
+          "id": "COMEX-2104",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 15775.88,
+          "quantityUnits": 23
+        },
+        {
+          "id": "COMEX-2105",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 19841.2,
+          "quantityUnits": 152
+        },
+        {
+          "id": "COMEX-2106",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 26681.17,
+          "quantityUnits": 96
+        },
+        {
+          "id": "COMEX-2107",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 22963.25,
+          "quantityUnits": 177
+        },
+        {
+          "id": "COMEX-2108",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 19283.18,
+          "quantityUnits": 151
+        },
+        {
+          "id": "COMEX-2109",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 20329.03,
+          "quantityUnits": 83
+        },
+        {
+          "id": "COMEX-2110",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 19348.59,
+          "quantityUnits": 151
+        },
+        {
+          "id": "COMEX-2111",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 18969.56,
+          "quantityUnits": 33
+        },
+        {
+          "id": "COMEX-2112",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 27751.14,
+          "quantityUnits": 137
+        },
+        {
+          "id": "COMEX-2113",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 18824.62,
+          "quantityUnits": 32
+        },
+        {
+          "id": "COMEX-2114",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 25856.77,
+          "quantityUnits": 115
+        },
+        {
+          "id": "COMEX-2115",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 22348.99,
+          "quantityUnits": 79
+        },
+        {
+          "id": "COMEX-2116",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 14522.75,
+          "quantityUnits": 102
+        },
+        {
+          "id": "COMEX-2117",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 22749.45,
+          "quantityUnits": 194
+        },
+        {
+          "id": "COMEX-2118",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 26375.9,
+          "quantityUnits": 161
+        },
+        {
+          "id": "COMEX-2119",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 27065.51,
+          "quantityUnits": 192
+        },
+        {
+          "id": "COMEX-2120",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 18720.11,
+          "quantityUnits": 192
+        },
+        {
+          "id": "COMEX-2121",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 23464.31,
+          "quantityUnits": 26
+        },
+        {
+          "id": "COMEX-2122",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 22205.36,
+          "quantityUnits": 121
+        },
+        {
+          "id": "COMEX-2123",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 21416.25,
+          "quantityUnits": 53
+        },
+        {
+          "id": "COMEX-2124",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 22365.28,
+          "quantityUnits": 79
+        },
+        {
+          "id": "COMEX-2125",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 31458.89,
+          "quantityUnits": 134
+        },
+        {
+          "id": "COMEX-2126",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 15306.74,
+          "quantityUnits": 160
+        },
+        {
+          "id": "COMEX-2127",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2024-Q3",
+          "unitPriceUsd": 30016.72,
+          "quantityUnits": 42
+        },
+        {
+          "id": "COMEX-2128",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2024-Q4",
+          "unitPriceUsd": 22450.63,
+          "quantityUnits": 193
+        },
+        {
+          "id": "COMEX-2129",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2025-Q1",
+          "unitPriceUsd": 19137.63,
+          "quantityUnits": 114
+        },
+        {
+          "id": "COMEX-2130",
+          "partnerIso": "NLD",
+          "partnerName": "Netherlands",
+          "incoterm": "CIF",
+          "period": "2025-Q2",
+          "unitPriceUsd": 28019.97,
+          "quantityUnits": 27
+        },
+        {
+          "id": "COMEX-2131",
+          "partnerIso": "DEU",
+          "partnerName": "Germany",
+          "incoterm": "FOB",
+          "period": "2025-Q3",
+          "unitPriceUsd": 20450.78,
+          "quantityUnits": 107
+        },
+        {
+          "id": "COMEX-2132",
+          "partnerIso": "JPN",
+          "partnerName": "Japan",
+          "incoterm": "FOB",
+          "period": "2025-Q4",
+          "unitPriceUsd": 24465.17,
+          "quantityUnits": 56
+        },
+        {
+          "id": "COMEX-2133",
+          "partnerIso": "USA",
+          "partnerName": "United States",
+          "incoterm": "CIF",
+          "period": "2026-Q1",
+          "unitPriceUsd": 31176.11,
+          "quantityUnits": 147
+        },
+        {
+          "id": "COMEX-2134",
+          "partnerIso": "CHN",
+          "partnerName": "China",
+          "incoterm": "FOB",
+          "period": "2026-Q2",
+          "unitPriceUsd": 30192.75,
+          "quantityUnits": 96
+        },
+        {
+          "id": "COMEX-2135",
+          "partnerIso": "SGP",
+          "partnerName": "Singapore",
+          "incoterm": "FOB",
+          "period": "2026-Q3",
+          "unitPriceUsd": 10034.2,
+          "quantityUnits": 100
+        }
+      ]
+    }
+  ]
+}

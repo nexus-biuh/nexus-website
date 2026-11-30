@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-01T01:00:00Z",
+  "tunnelGateway": "https://api.nexusdatalab.org",
+  "services": [
+    {
+      "id": "comex-duckdb",
+      "name": "UN Comex DuckDB API",
+      "engine": "FastAPI + DuckDB 1.1",
+      "endpointPath": "/api/v1/trade/flow",
+      "status": "online",
+      "latencyMs": 34,
+      "uptimePct": 99.84
+    },
+    {
+      "id": "network-shock",
+      "name": "Supply Chain Shock Solver",
+      "engine": "NetworkX + Econometrics",
+      "endpointPath": "/api/v1/network/shock",
+      "status": "online",
+      "latencyMs": 28,
+      "uptimePct": 99.90
+    },
+    {
+      "id": "hs-ollama",
+      "name": "Neural HS-Classifier",
+      "engine": "PyTorch + Ollama LLM",
+      "endpointPath": "/api/v1/hs/classify",
+      "status": "cached",
+      "latencyMs": null,
+      "uptimePct": 96.80
+    },
+    {
+      "id": "did-panel",
+      "name": "Tariff & Disaster DiD Engine",
+      "engine": "DuckDB + Python Statsmodels",
+      "endpointPath": "/api/v1/spatial/gwr",
+      "status": "online",
+      "latencyMs": 46,
+      "uptimePct": 99.70
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "generatedAt": "2026-11-30T18:00:00Z",
+  "networkName": "UN Comtrade (Comex) Global AI Compute, Battery-Critical Minerals & Industrial Supply Network",
+  "nodes": [
+    {
+      "id": "CHN",
+      "iso3": "CHN",
+      "label": "China (Refining, EV Batteries & Electronics)",
+      "clusterRole": "Critical Mineral Processing, Battery Cells & Global Manufacturing Hub",
+      "region": "East Asia",
+      "baselineExportMusd": 54800,
+      "domesticBufferShare": 0.36
+    },
+    {
+      "id": "USA",
+      "iso3": "USA",
+      "label": "United States (AI Chip Design, EDA & Demand)",
+      "clusterRole": "GPU/Accelerator Design, Semiconductor Tooling & Import Market",
+      "region": "North America",
+      "baselineExportMusd": 42900,
+      "domesticBufferShare": 0.32
+    },
+    {
+      "id": "TWN",
+      "iso3": "TWN",
+      "label": "Taiwan, China (Leading-Edge Foundry)",
+      "clusterRole": "Advanced Logic Wafer Fabrication & CoWoS Packaging Chokepoint",
+      "region": "East Asia",
+      "baselineExportMusd": 49100,
+      "domesticBufferShare": 0.14
+    },
+    {
+      "id": "NLD",
+      "iso3": "NLD",
+      "label": "Netherlands (EUV/DUV Photolithography)",
+      "clusterRole": "Advanced Lithography Systems & European Entrepôt Gateway",
+      "region": "Europe",
+      "baselineExportMusd": 32400,
+      "domesticBufferShare": 0.18
+    },
+    {
+      "id": "KOR",
+      "iso3": "KOR",
+      "label": "South Korea (HBM Memory & Cathode Precursors)",
+      "clusterRole": "High-Bandwidth Memory (HBM) & NCM Battery Materials Hub",
+      "region": "East Asia",
+      "baselineExportMusd": 41200,
+      "domesticBufferShare": 0.22
+    },
+    {
+      "id": "JPN",
+      "iso3": "JPN",
+      "label": "Japan (Wafers, Photoresists & Precision Robotics)",
+      "clusterRole": "Upstream Semiconductor Chemicals, Silicon Wafers & Separators",
+      "region": "East Asia",
+      "baselineExportMusd": 36500,
+      "domesticBufferShare": 0.28
+    },
+    {
+      "id": "DEU",
+      "iso3": "DEU",
+      "label": "Germany (Laser Optics, Automotive & Machinery)",
+      "clusterRole": "EUV Optical Subsystems, Industrial Machinery & EV Demand",
+      "region": "Europe",
+      "baselineExportMusd": 37800,
+      "domesticBufferShare": 0.27
+    },
+    {
+      "id": "AUS",
+      "iso3": "AUS",
+      "label": "Australia (Spodumene Lithium & Rare Earth Extraction)",
+      "clusterRole": "Upstream Hard-Rock Lithium & Critical Mineral Concentrate Exporter",
+      "region": "South America & Oceania",
+      "baselineExportMusd": 26400,
+      "domesticBufferShare": 0.19
+    },
+    {
+      "id": "CHL",
+      "iso3": "CHL",
+      "label": "Chile (Atacama Brine Lithium Carbonate)",
+      "clusterRole": "Processed Lithium Carbonate (HS 283691) & Copper Supply Chokepoint",
+      "region": "South America & Oceania",
+      "baselineExportMusd": 21800,
+      "domesticBufferShare": 0.15
+    },
+    {
+      "id": "IDN",
+      "iso3": "IDN",
+      "label": "Indonesia (Refined Class-1 Nickel & MHP)",
+      "clusterRole": "Processed Battery-Grade Nickel Matte & Hydroxide Hub",
+      "region": "Southeast Asia",
+      "baselineExportMusd": 24100,
+      "domesticBufferShare": 0.21
+    },
+    {
+      "id": "SGP",
+      "iso3": "SGP",
+      "label": "Singapore (ASEAN Compute & Semiconductor Hub)",
+      "clusterRole": "Data-Center Compute Distribution, Wafer Fab & Maritime Chokepoint",
+      "region": "Southeast Asia",
+      "baselineExportMusd": 28700,
+      "domesticBufferShare": 0.13
+    },
+    {
+      "id": "MYS",
+      "iso3": "MYS",
+      "label": "Malaysia (Penang OSAT Chip Packaging & Test)",
+      "clusterRole": "Back-End AI Server Assembly, ATP Packaging & Testing",
+      "region": "Southeast Asia",
+      "baselineExportMusd": 23900,
+      "domesticBufferShare": 0.17
+    },
+    {
+      "id": "VNM",
+      "iso3": "VNM",
+      "label": "Vietnam (Electronics Diversification & Assembly)",
+      "clusterRole": "Tariff-Reallocated Consumer & Compute Hardware Assembly",
+      "region": "Southeast Asia",
+      "baselineExportMusd": 22500,
+      "domesticBufferShare": 0.18
+    },
+    {
+      "id": "MEX",
+      "iso3": "MEX",
+      "label": "Mexico (North American Nearshoring Corridor)",
+      "clusterRole": "Server Rack Integration, Automotive Harnesses & EV Packs",
+      "region": "North America",
+      "baselineExportMusd": 21200,
+      "domesticBufferShare": 0.20
+    }
+  ],
+  "edges": [
+    { "source": "DEU", "target": "NLD", "volumeMusd": 6400, "commodityGroup": "AI Chips & Compute", "substitutability": 0.06 },
+    { "source": "NLD", "target": "TWN", "volumeMusd": 8200, "commodityGroup": "AI Chips & Compute", "substitutability": 0.05 },
+    { "source": "NLD", "target": "KOR", "volumeMusd": 5600, "commodityGroup": "AI Chips & Compute", "substitutability": 0.07 },
+    { "source": "NLD", "target": "CHN", "volumeMusd": 6900, "commodityGroup": "AI Chips & Compute", "substitutability": 0.12 },
+    { "source": "JPN", "target": "TWN", "volumeMusd": 7100, "commodityGroup": "AI Chips & Compute", "substitutability": 0.15 },
+    { "source": "JPN", "target": "KOR", "volumeMusd": 6200, "commodityGroup": "AI Chips & Compute", "substitutability": 0.16 },
+    { "source": "JPN", "target": "CHN", "volumeMusd": 6800, "commodityGroup": "AI Chips & Compute", "substitutability": 0.21 },
+    { "source": "USA", "target": "TWN", "volumeMusd": 7400, "commodityGroup": "AI Chips & Compute", "substitutability": 0.10 },
+    { "source": "TWN", "target": "USA", "volumeMusd": 12600, "commodityGroup": "AI Chips & Compute", "substitutability": 0.09 },
+    { "source": "TWN", "target": "CHN", "volumeMusd": 10400, "commodityGroup": "AI Chips & Compute", "substitutability": 0.18 },
+    { "source": "TWN", "target": "SGP", "volumeMusd": 6100, "commodityGroup": "AI Chips & Compute", "substitutability": 0.22 },
+    { "source": "TWN", "target": "MYS", "volumeMusd": 5900, "commodityGroup": "AI Chips & Compute", "substitutability": 0.24 },
+    { "source": "KOR", "target": "CHN", "volumeMusd": 9800, "commodityGroup": "AI Chips & Compute", "substitutability": 0.20 },
+    { "source": "KOR", "target": "USA", "volumeMusd": 8700, "commodityGroup": "AI Chips & Compute", "substitutability": 0.19 },
+    { "source": "SGP", "target": "CHN", "volumeMusd": 5800, "commodityGroup": "AI Chips & Compute", "substitutability": 0.27 },
+    { "source": "MYS", "target": "USA", "volumeMusd": 6400, "commodityGroup": "AI Chips & Compute", "substitutability": 0.31 },
+    { "source": "MYS", "target": "CHN", "volumeMusd": 5300, "commodityGroup": "AI Chips & Compute", "substitutability": 0.29 },
+    { "source": "AUS", "target": "CHN", "volumeMusd": 9400, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.17 },
+    { "source": "CHL", "target": "CHN", "volumeMusd": 7600, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.19 },
+    { "source": "CHL", "target": "KOR", "volumeMusd": 4200, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.23 },
+    { "source": "IDN", "target": "CHN", "volumeMusd": 8900, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.16 },
+    { "source": "IDN", "target": "KOR", "volumeMusd": 3600, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.25 },
+    { "source": "CHN", "target": "DEU", "volumeMusd": 9100, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.21 },
+    { "source": "CHN", "target": "USA", "volumeMusd": 8400, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.26 },
+    { "source": "CHN", "target": "KOR", "volumeMusd": 6700, "commodityGroup": "Battery-Critical Minerals", "substitutability": 0.18 },
+    { "source": "CHN", "target": "VNM", "volumeMusd": 8800, "commodityGroup": "Industrial Intermediates", "substitutability": 0.32 },
+    { "source": "CHN", "target": "MEX", "volumeMusd": 6900, "commodityGroup": "Industrial Intermediates", "substitutability": 0.34 },
+    { "source": "VNM", "target": "USA", "volumeMusd": 8500, "commodityGroup": "Industrial Intermediates", "substitutability": 0.36 },
+    { "source": "MEX", "target": "USA", "volumeMusd": 9600, "commodityGroup": "Industrial Intermediates", "substitutability": 0.33 },
+    { "source": "DEU", "target": "CHN", "volumeMusd": 7200, "commodityGroup": "Industrial Intermediates", "substitutability": 0.28 },
+    { "source": "DEU", "target": "USA", "volumeMusd": 7500, "commodityGroup": "Industrial Intermediates", "substitutability": 0.27 }
+  ]
+}
