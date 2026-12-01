@@ -745,12 +745,11 @@ export function HeroNetworkGraph() {
   return (
     <div
       ref={containerRef}
-      className="relative h-[390px] w-full overflow-hidden rounded-2xl border border-rule bg-paper-elevated/85 shadow-panel backdrop-blur-xs"
+      className="relative h-[310px] w-full overflow-hidden rounded-2xl border border-rule bg-paper-elevated/85 shadow-panel backdrop-blur-xs sm:h-[360px] lg:h-[390px]"
     >
       <canvas
         ref={canvasRef}
-        style={{ width: `${dimensions.width}px`, height: '390px' }}
-        className="block cursor-grab active:cursor-grabbing"
+        className="block h-full w-full cursor-grab active:cursor-grabbing"
         aria-label="Interactive 3D Globe centered on Hainan and Germany with dynamic trade arcs"
       />
 

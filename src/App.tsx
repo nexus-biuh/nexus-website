@@ -46,6 +46,7 @@ export function App() {
             <Route path="/methods" element={<Methods />} />
             <Route path="/methods/:slug" element={<MethodDetail />} />
             <Route path="/datasets" element={<Datasets />} />
+            <Route path="/datasets/:datasetId" element={<Datasets />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/members" element={<Members />} />

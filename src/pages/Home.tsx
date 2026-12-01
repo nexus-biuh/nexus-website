@@ -41,26 +41,28 @@ export function Home() {
     <div>
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-rule bg-scientific-grid">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+          <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+            <div className="min-w-0 lg:col-span-7">
               <a
                 href="https://www.hainan-biuh.edu.cn/en/homepage/"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-rule bg-paper-elevated px-3 py-1 font-mono text-xs text-ink-muted shadow-2xs transition hover:border-accent hover:text-ink"
+                className="inline-flex max-w-full items-center gap-2 rounded-2xl border border-rule bg-paper-elevated px-3 py-1.5 font-mono text-[11px] leading-snug text-ink-muted shadow-2xs transition hover:border-accent hover:text-ink sm:rounded-full sm:text-xs"
               >
-                <MapPin className="h-3.5 w-3.5 text-accent" />
-                <span>Study Group at BiUH · Hainan Bielefeld University of Applied Sciences, China</span>
-                <ExternalLink className="h-3 w-3 opacity-60" />
+                <MapPin className="h-3.5 w-3.5 shrink-0 text-accent" />
+                <span className="min-w-0">
+                  Study Group at BiUH · Hainan Bielefeld University of Applied Sciences, China
+                </span>
+                <ExternalLink className="h-3 w-3 shrink-0 opacity-60" />
               </a>
 
-              <h1 className="mt-5 font-serif text-4xl font-bold leading-[1.12] tracking-tight text-ink sm:text-5xl">
+              <h1 className="mt-5 font-serif text-3xl font-bold leading-[1.14] tracking-tight text-ink sm:text-5xl">
                 Econometrics, Data Science &amp; Applied AI
               </h1>
 
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
-                <strong>Nexus Data Lab</strong> is an undergraduate research study group at{' '}
+                <strong>Nexus Data Lab</strong> is an research study group at{' '}
                 <strong>BiUH (Hainan, China)</strong> led by <strong>Guilherme Viegas</strong>.
                 Currently centered on the{' '}
                 <span className="font-medium text-ink">
@@ -68,7 +70,7 @@ export function Home() {
                 </span>{' '}
                 dataset—and now expanding toward global tariff, critical-mineral, compute, and
                 natural-disaster datasets—our bachelor researchers combine Econometrics, Data
-                Science, Machine Learning, and Neural Networks with interactive D3.js workbenches.
+                Science, Machine Learning, and Neural Networks with interactive workbenches.
               </p>
 
               {/* Core Study Group Themes */}
@@ -101,25 +103,31 @@ export function Home() {
               </div>
 
               {/* Relocated Study Group Summary Strip */}
-              <div className="mt-7 inline-flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border border-rule bg-paper-elevated/90 px-4 py-2.5 font-mono text-xs text-ink-muted shadow-2xs backdrop-blur-xs">
+              <div className="mt-7 flex w-full flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border border-rule bg-paper-elevated/90 px-4 py-2.5 font-mono text-xs text-ink-muted shadow-2xs backdrop-blur-xs sm:inline-flex sm:w-auto">
                 <Link to="/members" className="inline-flex items-center gap-1.5 hover:text-ink">
-                  <Users className="h-3.5 w-3.5 text-accent" />
-                  <strong className="text-ink">{LAB_MEMBERS.length}</strong> Members (1 Lead · 5 BiUH Students)
+                  <Users className="h-3.5 w-3.5 shrink-0 text-accent" />
+                  <span>
+                    <strong className="text-ink">{LAB_MEMBERS.length}</strong> Members (1 Lead · 5 BiUH Students)
+                  </span>
                 </Link>
-                <span className="text-ink-faint">·</span>
+                <span className="hidden text-ink-faint sm:inline">·</span>
                 <Link to="/datasets" className="inline-flex items-center gap-1.5 hover:text-ink">
-                  <Database className="h-3.5 w-3.5 text-accent" />
-                  <strong className="text-ink">{DATASETS.length}</strong> Datasets
+                  <Database className="h-3.5 w-3.5 shrink-0 text-accent" />
+                  <span>
+                    <strong className="text-ink">{DATASETS.length}</strong> Datasets
+                  </span>
                 </Link>
-                <span className="text-ink-faint">·</span>
+                <span className="hidden text-ink-faint sm:inline">·</span>
                 <Link to="/publications" className="inline-flex items-center gap-1.5 hover:text-ink">
-                  <BookOpen className="h-3.5 w-3.5 text-accent" />
-                  <strong className="text-ink">{STUDENT_WIP_STUDIES.length}</strong> Ongoing WIP Studies
+                  <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
+                  <span>
+                    <strong className="text-ink">{STUDENT_WIP_STUDIES.length}</strong> Ongoing WIP Studies
+                  </span>
                 </Link>
               </div>
             </div>
 
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <HeroNetworkGraph />
             </div>
           </div>
@@ -237,8 +245,8 @@ export function Home() {
                   <TrackBadge track={app.category} />
                   <span
                     className={`rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold ${app.defaultSimulatedStatus === 'LIVE ENDPOINT'
-                        ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
-                        : 'bg-amber-500/10 text-amber-800 dark:text-amber-300'
+                      ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                      : 'bg-amber-500/10 text-amber-800 dark:text-amber-300'
                       }`}
                   >
                     {app.defaultSimulatedStatus}
